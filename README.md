@@ -6,7 +6,7 @@ The IcePlantGenome.sh script included in this repository allows for reproduction
 
 Before running the script, ensure you have downloaded the raw genome files from the NCBI SRA database using the provided accession numbers (to be added once the paper is published). Also, install the following software packages as per their documentation:
 
-### Software pacckages and versions used for assembly, polishing, and quality control
+### Software packages and versions used for assembly, polishing, and quality control
 
 nanoFilt/2.7.1
 
@@ -22,7 +22,7 @@ busco/5.3.0
 
 assembly-stats/1.0.1
 
-### Software pacckages used for annotation
+### Software packages used for annotation
 
 maker/2.31.6
 
@@ -180,5 +180,5 @@ The script must be ran in a directory containing the protein sequence file of th
 To run the script, execute the command below:
 
 ```sh
-Python3 AddGeneName.py
+python3 AddGeneName.py
 ```
